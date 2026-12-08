@@ -1,0 +1,9 @@
+
+{
+  "servers": [
+    {
+      "name": "My Anisette V3",
+      "address": "http://192.168.0.19:6969"
+    }
+  ]
+}
